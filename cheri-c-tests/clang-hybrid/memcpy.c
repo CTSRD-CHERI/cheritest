@@ -56,7 +56,7 @@ typedef	long word;		/* "word" used for medium copy speed */
 #define	wmask	(wsize - 1)
 
 /* "pointer" used for optimal copy speed when pointers are large */
-#ifdef __CHERI__
+#if __has_feature(cheri) || __has_feature(capabilities)
 typedef	__uintcap_t ptr;
 #define CAPABILITY __capability
 #else
