@@ -24,6 +24,8 @@
 #
 # @BERI_LICENSE_HEADER_END@
 
+.set noat
+
 # Test that an exception is raised if an unconditional branch goes
 # outside the range of PCC (before the delay slot).
 .macro branch_out_of_bounds bad_addr_gpr
